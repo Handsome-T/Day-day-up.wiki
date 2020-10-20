@@ -7,7 +7,7 @@
 视图解析器（ViewResovler）:进行视图解析，返回view对象（常见的有JSP,FreeMark等）。
 二、SpingMVC的工作原理
 这里写图片描述
-![MVC](https://blog.csdn.net/wdehxiang/article/details/77619512?utm_medium=distribute.pc_relevant_t0.none-task-blog-BlogCommendFromMachineLearnPai2-1.channel_param&depth_1-utm_source=distribute.pc_relevant_t0.none-task-blog-BlogCommendFromMachineLearnPai2-1.channel_param)
+![MVC](https://img-blog.csdn.net/20180918085109774?watermark/2/text/aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3dlaXhpbl8zNzY1NjEyNQ==/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70)
 
 
 下面是文字步骤说明：
