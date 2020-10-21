@@ -1,4 +1,4 @@
-##我是Redis
+## 我是Redis
 
 你好，我是Redis，一个叫Antirez的男人把我带到了这个世界上。 ![图片](https://img2020.cnblogs.com/blog/659280/202009/659280-20200914095729796-1088270694.png)
 
@@ -20,19 +20,33 @@
 
 ```
 
-*String
+* 
 
-*Hash
+String
 
-*List
+* 
 
-*Set
+Hash
 
-*SortedSet
+* 
 
-*Bitmap
+List
 
-*······
+* 
+
+Set
+
+* 
+
+SortedSet
+
+* 
+
+Bitmap
+
+* 
+
+······
 
 ```
 
@@ -42,7 +56,7 @@
 
 有了我的加入，网络服务的性能提升了不少，这都归功于我为数据库挨了不少枪子儿。
 
-##<a name="t1"></a><a name="t1"></a>缓存过期 &amp;&amp; 缓存淘汰
+## <a name="t1"></a><a name="t1"></a>缓存过期 &amp;&amp; 缓存淘汰
 
 不过很快我发现事情不妙了，我缓存的数据都是在内存中，可是就算是在服务器上，内存的空间资源还是很有限的，不能无节制的这么存下去，我得想个办法，不然吃枣药丸。
 
@@ -80,27 +94,43 @@
 
 ```
 
-*noeviction：返回错误，不会删除任何键值
+* 
 
-*allkeys-lru：使用LRU算法删除最近最少使用的键值
+noeviction：返回错误，不会删除任何键值
 
-*volatile-lru：使用LRU算法从设置了过期时间的键集合中删除最近最少使用的键值
+* 
 
-*allkeys-random：从所有key随机删除
+allkeys-lru：使用LRU算法删除最近最少使用的键值
 
-*volatile-random：从设置了过期时间的键的集合中随机删除
+* 
 
-*volatile-ttl：从设置了过期时间的键中删除剩余时间最短的键
+volatile-lru：使用LRU算法从设置了过期时间的键集合中删除最近最少使用的键值
 
-*volatile-lfu：从配置了过期时间的键中删除使用频率最少的键
+* 
 
-*allkeys-lfu：从所有键中删除使用频率最少的键
+allkeys-random：从所有key随机删除
+
+* 
+
+volatile-random：从设置了过期时间的键的集合中随机删除
+
+* 
+
+volatile-ttl：从设置了过期时间的键中删除剩余时间最短的键
+
+* 
+
+volatile-lfu：从配置了过期时间的键中删除使用频率最少的键
+
+* 
+
+allkeys-lfu：从所有键中删除使用频率最少的键
 
 ```
 
 有了上面几套组合拳，我再也不用担心过期数据多了把空间撑满的问题了~
 
-##<a name="t2"></a><a name="t2"></a>缓存穿透 &amp;&amp; 布隆过滤器
+## <a name="t2"></a><a name="t2"></a>缓存穿透 &amp;&amp; 布隆过滤器
 
 我的日子过的还挺舒坦，不过MySQL大哥就没我这么舒坦了，有时候遇到些烦人的请求，查询的数据不存在，MySQL就要白忙活一场！不仅如此，因为不存在，我也没法缓存啊，导致同样的请求来了每次都要去让MySQL白忙活一场。我作为缓存的价值就没得到体现啦！这就是人们常说的缓存穿透。
 
@@ -120,7 +150,7 @@
 
 我把这位朋友介绍给了应用程序，不存在的数据就不必去叨扰MySQL了，轻松帮忙解决了缓存穿透的问题。
 
-##<a name="t3"></a><a name="t3"></a>缓存击穿 &amp;&amp; 缓存雪崩
+## <a name="t3"></a><a name="t3"></a>缓存击穿 &amp;&amp; 缓存雪崩
 
 这之后过了一段时间太平日子，直到那一天···
 
@@ -156,7 +186,7 @@ MySQL大哥听了眉头一皱，“那你倒是想个办法啊，三天两头折
 
 我们终于又过上了舒适的日子···
 
-##<a name="t4"></a><a name="t4"></a>彩蛋
+## <a name="t4"></a><a name="t4"></a>彩蛋
 
 ```
 
@@ -170,7 +200,7 @@ MySQL大哥听了眉头一皱，“那你倒是想个办法啊，三天两头折
 
 ```
 
-##<a name="t5"></a><a name="t5"></a>往期TOP5文章
+## <a name="t5"></a><a name="t5"></a>往期TOP5文章
 
 <a href="https://mp.weixin.qq.com/s?__biz=MzIyNjMxOTY0NA==&amp;mid=2247484717&amp;idx=1&amp;sn=2c1dd6c389c8476eb4fd178c714eaafc&amp;scene=21#wechat_redirect" rel="nofollow">CPU明明8个核，网卡为啥拼命折腾一号核？</a>
 
