@@ -20,33 +20,19 @@
 
 ```
 
-* 
+* String
 
-String
+* Hash
 
-* 
+* List
 
-Hash
+* Set
 
-* 
+* SortedSet
 
-List
+* Bitmap
 
-* 
-
-Set
-
-* 
-
-SortedSet
-
-* 
-
-Bitmap
-
-* 
-
-······
+* ······
 
 ```
 
@@ -94,37 +80,21 @@ Bitmap
 
 ```
 
-* 
+* noeviction：返回错误，不会删除任何键值
 
-noeviction：返回错误，不会删除任何键值
+* allkeys-lru：使用LRU算法删除最近最少使用的键值
 
-* 
+* volatile-lru：使用LRU算法从设置了过期时间的键集合中删除最近最少使用的键值
 
-allkeys-lru：使用LRU算法删除最近最少使用的键值
+* allkeys-random：从所有key随机删除
 
-* 
+* volatile-random：从设置了过期时间的键的集合中随机删除
 
-volatile-lru：使用LRU算法从设置了过期时间的键集合中删除最近最少使用的键值
+* volatile-ttl：从设置了过期时间的键中删除剩余时间最短的键
 
-* 
+* volatile-lfu：从配置了过期时间的键中删除使用频率最少的键
 
-allkeys-random：从所有key随机删除
-
-* 
-
-volatile-random：从设置了过期时间的键的集合中随机删除
-
-* 
-
-volatile-ttl：从设置了过期时间的键中删除剩余时间最短的键
-
-* 
-
-volatile-lfu：从配置了过期时间的键中删除使用频率最少的键
-
-* 
-
-allkeys-lfu：从所有键中删除使用频率最少的键
+* allkeys-lfu：从所有键中删除使用频率最少的键
 
 ```
 
@@ -213,3 +183,4 @@ MySQL大哥听了眉头一皱，“那你倒是想个办法啊，三天两头折
 <a href="https://mp.weixin.qq.com/s?__biz=MzIyNjMxOTY0NA==&amp;mid=2247484098&amp;idx=1&amp;sn=1c6a80bd949f875fa361f7b47654e5bd&amp;scene=21#wechat_redirect" rel="nofollow">一个HTTP数据包的奇幻之旅</a>
 
 ![图片](https://img2020.cnblogs.com/blog/659280/202009/659280-20200914100036461-1520297925.png)
+
