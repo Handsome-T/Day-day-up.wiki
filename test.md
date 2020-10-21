@@ -1,3 +1,10 @@
+<div class="post">
+<h1 class="postTitle">
+<a class="postTitle2 vertical-middle" href="https://www.cnblogs.com/xuanyuan/p/13850548.html" id="cb_post_title_url">
+<span>一口气看完45个寄存器，CPU核心技术大揭秘</span>
+</a>
+</h1>
+<div class="clear"></div>
 <div class="postBody">
 <div class="blogpost-body" id="cnblogs_post_body">
 <h2 data-tool="mdnice编辑器">序言</h2>
@@ -303,4 +310,12 @@
 <div class="clear"></div>
 <div id="post_next_prev"></div>
 </div>
+</div>
+<div class="postDesc">posted @ 
+<span id="post-date">2020-10-21 09:25</span> 
+<a href="https://www.cnblogs.com/xuanyuan/">轩辕之风</a> 
+阅读(<span id="post_view_count">264</span>) 
+评论(<span id="post_comment_count">3</span>) 
+<a href="https://i.cnblogs.com/EditPosts.aspx?postid=13850548" rel="nofollow">编辑</a> 
+<a href="javascript:void(0)" onclick="AddToWz(13850548);return false;">收藏</a></div>
 </div>
