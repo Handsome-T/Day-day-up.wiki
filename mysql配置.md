@@ -1,0 +1,1 @@
+[mac+idea+mysql安装](https://blog.csdn.net/SSY_1992/article/details/88235965)
