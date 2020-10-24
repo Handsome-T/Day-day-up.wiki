@@ -1,0 +1,1 @@
+[新建方法](https://www.jianshu.com/p/2a37c26d1928)
