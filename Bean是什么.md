@@ -1,0 +1,1 @@
+[Bean](https://www.cnblogs.com/solverpeng/p/5689360.html)
