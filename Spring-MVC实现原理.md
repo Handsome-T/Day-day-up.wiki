@@ -25,3 +25,6 @@
 * 9、视图解析器向前端控制器返回View。
 * 10、前端控制器对视图进行渲染。
 * 11、前端控制器向用户响应结果。
+
+
+![](https://img-blog.csdnimg.cn/20190902174000533.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L2JpbnRvWXU=,size_16,color_FFFFFF,t_70)
