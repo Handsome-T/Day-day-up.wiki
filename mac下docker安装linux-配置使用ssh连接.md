@@ -9,19 +9,7 @@
             <div class="article-info-box">
                 <div class="article-bar-top">
                     <img class="article-type-img" src="https://csdnimg.cn/release/blogv2/dist/pc/img/original.png" alt="">
-                    <div class="bar-content">
-                    <a class="follow-nickName" href="https://me.csdn.net/m00102981" target="_blank" rel="noopener">终身幼儿园</a>
-                    <span class="time">2020-10-10 14:58:16</span>
-                    <img class="article-read-img article-heard-img" src="https://csdnimg.cn/release/blogv2/dist/pc/img/articleReadEyes.png" alt="">
-                    <span class="read-count">34</span>
-                    <a id="blog_detail_zk_collection" class="un-collection" data-report-click="{&quot;mod&quot;:&quot;popu_823&quot;,&quot;spm&quot;:&quot;1001.2101.3001.4232&quot;,&quot;ab&quot;:&quot;new&quot;}">
-                        <img class="article-collect-img article-heard-img un-collect-status" style="display:inline-block" src="https://csdnimg.cn/release/blogv2/dist/pc/img/tobarCollect.png" alt="">
-                        <img class="article-collect-img article-heard-img collect-status" style="display:none" src="https://csdnimg.cn/release/blogv2/dist/pc/img/tobarCollectionActive.png" alt="">
-                        <span class="name">收藏</span>
-                        <span class="get-collection">
-                        </span>
-                    </a>
-                    </div>
+                   
                 </div>
                 <div class="blog-tags-box">
                     <div class="tags-box artic-tag-box">
@@ -30,9 +18,7 @@
                 <div class="up-time" style="left: 117.891px; display: none;"><span>最后发布:2020-10-10 14:58:16</span><span>首次发布:2020-10-10 14:58:16</span></div>
                 <div class="slide-content-box">
                     <div class="article-copyright">
-                        <div class="creativecommons">
-                            版权声明：本文为博主原创文章，遵循<a href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener"> CC 4.0 BY-SA </a>版权协议，转载请附上原文出处链接和本声明。
-                        </div>
+                       
                         <div class="article-source-link">
                             本文链接：<a href="https://blog.csdn.net/m00102981/article/details/108997211" target="_blank">https://blog.csdn.net/m00102981/article/details/108997211</a>
                         </div>
@@ -52,8 +38,8 @@
                         <path stroke-linecap="round" d="M5,0 0,2.5 5,5z" id="raphael-marker-block" style="-webkit-tap-highlight-color: rgba(0, 0, 0, 0);"></path>
                     </svg>
                     <h3 id="1、进入docker中的linux需要安装ssh服务"><a name="t0"></a><a name="t0"></a>1、进入docker中的linux需要安装ssh服务</h3> 
-<pre class="prettyprint"><code class="has-numbering" onclick="mdcp.signin(event)" style="position: unset;">apt-get update
-apt-get install openssh-server openssh-client<div class="hljs-button signin" data-title="登录后复制" data-report-click="{&quot;spm&quot;:&quot;1001.2101.3001.4259&quot;}"></div></code><ul class="pre-numbering" style=""><li style="color: rgb(153, 153, 153);">1</li></ul></pre>
+<pre class="prettyprint"><code class="has-numbering" onclick="mdcp.signin(event)" style="position: unset;">-----
+yum -y install openssh-server<div class="hljs-button signin" data-title="登录后复制" data-report-click="{&quot;spm&quot;:&quot;1001.2101.3001.4259&quot;}"></div></code><ul class="pre-numbering" style=""><li style="color: rgb(153, 153, 153);">1</li></ul></pre>
 <h3 id="2、设置docker的root登录权限为yes"><a name="t1"></a><a name="t1"></a>2、设置docker的root登录权限为yes</h3> 
 <p>修改/etc/ssh/sshd_config文件，找到PermitRootLogin，参数修改为yes</p> 
 <pre class="prettyprint"><code class="has-numbering" onclick="mdcp.signin(event)" style="position: unset;">vim /etc/ssh/sshd_config<div class="hljs-button signin" data-title="登录后复制" data-report-click="{&quot;spm&quot;:&quot;1001.2101.3001.4259&quot;}"></div></code><ul class="pre-numbering" style=""></ul></pre>
