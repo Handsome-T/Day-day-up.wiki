@@ -74,7 +74,7 @@ drwxr-xr-x 1 root root   4096 Oct 10 03:32 ../
 <h3 id="5、退出容器"><a name="t4"></a><a name="t4"></a>5、退出容器</h3> 
 <p>exit命令退出容器</p> 
 <h3 id="6、提交这个container为一个新的image"><a name="t5"></a><a name="t5"></a>6、提交这个container为一个新的image</h3> 
-<pre class="prettyprint"><code class="has-numbering" onclick="mdcp.signin(event)" style="position: unset;">docker commit &lt;容器id&gt; &lt;镜像名称&gt;<div class="hljs-button signin" data-title="登录后复制" data-report-click="{&quot;spm&quot;:&quot;1001.2101.3001.4259&quot;}"></div></code><ul class="pre-numbering" style=""></ul></pre>
+<pre class="prettyprint"><code class="has-numbering" onclick="mdcp.signin(event)" style="position: unset;">docker commit &lt;要保存的容器名称&gt; &lt;保存为“镜像名称”&gt;<div class="hljs-button signin" data-title="登录后复制" data-report-click="{&quot;spm&quot;:&quot;1001.2101.3001.4259&quot;}"></div></code><ul class="pre-numbering" style=""></ul></pre>
 <h3 id="7、使用新的镜像启动一个指定了ip映射的新容器"><a name="t6"></a><a name="t6"></a>7、使用新的镜像启动一个指定了ip映射的新容器</h3> 
 <p>把容器的22端口映射到虚拟机的8122端口</p> 
 <pre class="prettyprint"><code class="has-numbering" onclick="mdcp.signin(event)" style="position: unset;">docker run --name &lt;容器名称&gt; -i -t -p 8122:22 &lt;镜像ID&gt; /usr/sbin/sshd -D<div class="hljs-button signin" data-title="登录后复制" data-report-click="{&quot;spm&quot;:&quot;1001.2101.3001.4259&quot;}"></div></code><ul class="pre-numbering" style=""></ul></pre>
