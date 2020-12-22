@@ -1,3 +1,4 @@
+
 intern()函数用法：返回字符串的规范化表示。首先检查常量池中是否存在与此字符串equal的字符串，如果存在则返回该引用；不存在，把字符串放入常量池中。JDK1.7后，不再拷贝一份字符串放入常量池，而是在常量池中生成一个对堆中对象的引用。
 ```
 public class HelloWorld {
@@ -79,3 +80,5 @@ System.out.println(s == s2.intern());
 System.out.println(s1 == s2.intern());
 A：false，false，true。
 ```
+
+https://blog.csdn.net/soonfly/article/details/70147205
