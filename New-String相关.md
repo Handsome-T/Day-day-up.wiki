@@ -26,6 +26,7 @@ public class HelloWorld {
 ```
 true
 ```
+
 解析：区别在于把返回的常量池中字符串的引用赋值给了str2，这样str2和str1都指向常量池字符串，所以结果为true。而且堆中的对象可以被回收了。
 ```
 public class HelloWorld {
@@ -40,6 +41,7 @@ public class HelloWorld {
 ```
 true
 ```
+
 解析：改变了代码顺序。str2.intern()检查发现此时常量池没有此字符串，因此在常量池中加入该对象的引用。而在进行String str1 = “str01”;字面量赋值的时候，常量池中已经存在一个引用，所以直接返回了该引用，因此str1和str2都指向堆中的同一个字符串，返回true。
 
 ```
@@ -60,12 +62,14 @@ public class HelloWorld {
     }
 }
 ```
+```
 String s1 = “abc”;
 final String s2 = “a”;
 final String s3 = “bc”;
 String s4 = s2 + s3;
 System.out.println(s1 == s4);
-A：true，因为final变量在编译后会直接替换成对应的值，所以实际上等于s4=”a”+”bc”，而这种情况下，编译器会直接合并为s4=”abc”，所以最终s1==s4。
+```
+解析：A：true，因为final变量在编译后会直接替换成对应的值，所以实际上等于s4=”a”+”bc”，而这种情况下，编译器会直接合并为s4=”abc”，所以最终s1==s4。
 ```
 String s = new String(“abc”);
 String s1 = “abc”;
