@@ -1,3 +1,6 @@
+[牛客JZ-41 和为s的正数连续序列](https://www.nowcoder.com/practice/c451a3fd84b64cb19485dad758a55ebe?tpId=13&rp=1&ru=%2Fta%2Fcoding-interviews&qru=%2Fta%2Fcoding-interviews%2Fquestion-ranking)
+
+
 错误示范：
 ```java
 import java.util.ArrayList;
